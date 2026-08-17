@@ -19,7 +19,9 @@ Planned tools (filled in below as each agent's PR lands):
 
 - `tools/wordcount.py` — word frequency counter (reads a file or stdin)
 - `tools/passgen.py` — random password generator
-- `tools/tempconvert.py` — Celsius/Fahrenheit/Kelvin converter
+- `tools/tempconvert.py` — converts a temperature between Celsius, Fahrenheit,
+  and Kelvin from the command line, e.g.
+  `python -m tools.tempconvert 100 --from c --to f` prints `212.0`
 
 ## How this repo was built
 
