@@ -17,7 +17,9 @@ python -m pytest
 
 Planned tools (filled in below as each agent's PR lands):
 
-- `tools/wordcount.py` — word frequency counter (reads a file or stdin)
+- `tools/wordcount.py` — counts case-insensitive word frequency from a file or
+  stdin, punctuation stripped, sorted by count then alphabetically (e.g.
+  `python -m tools.wordcount notes.txt --top 5`)
 - `tools/passgen.py` — random password generator
 - `tools/tempconvert.py` — Celsius/Fahrenheit/Kelvin converter
 
