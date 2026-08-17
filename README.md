@@ -18,7 +18,7 @@ python -m pytest
 Planned tools (filled in below as each agent's PR lands):
 
 - `tools/wordcount.py` — word frequency counter (reads a file or stdin)
-- `tools/passgen.py` — random password generator
+- `tools/passgen.py` — cryptographically secure random password generator; e.g. `python -m tools.passgen --length 20 --no-symbols`
 - `tools/tempconvert.py` — Celsius/Fahrenheit/Kelvin converter
 
 ## How this repo was built
